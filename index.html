@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe Syngenta: hectáreas voladas y procesadas (diapositivas)</title>
+<meta name="claude:search" content="Presentación en diapositivas con estilo Vistaguay sobre hectáreas voladas y procesadas del proyecto Syngenta: resumen, cultivo, pre y pos-emergencia y localidad.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#0c1711;--dark2:#13231a;--g:#2BB673;--g2:#1f9a5f;--glight:#E9F8F0;--t:#14201a;--m:#66766d;--line:#dde8e2;--bg:#F4F8F5;--card:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--t);font:15px/1.55 "Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden}
+.deck{height:100vh;overflow-y:auto;scroll-snap-type:y mandatory}
+.slide{min-height:100vh;scroll-snap-align:start;display:flex;flex-direction:column}
+header{background:var(--dark);padding:18px 40px;display:flex;align-items:center}
+header svg{height:26px;width:auto;display:block}
+.dark{background:var(--dark);color:#fff}
+.body{flex:1;padding:36px 40px;max-width:1200px;width:100%;margin:0 auto;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{color:var(--g);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:46px;line-height:1.1;margin:8px 0 12px;font-weight:800}
+h1 em{font-style:normal;color:var(--g)}
+h2{font-size:30px;margin:0 0 6px;font-weight:800}
+.lead{color:var(--m);margin:0 0 22px}
+.p{color:#c3d3ca;font-size:17px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.stat{background:var(--card);color:var(--t);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(12,23,17,.12)}
+.stat b{display:block;font-size:40px;font-weight:800;color:var(--g2)}
+.stat span{color:var(--m);font-size:14px}
+.card{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line);box-shadow:0 6px 20px rgba(12,23,17,.05)}
+.card h3{margin:0 0 12px;font-size:17px;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1.2fr;gap:22px;align-items:center}
+.chart{position:relative;height:330px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:10px 12px;text-align:right}th:first-child,td:first-child{text-align:left}
+th{background:var(--dark2);color:#fff;font-weight:600;font-size:13px}
+tbody tr:nth-child(even) td{background:#F6FAF8}
+tbody td{border-top:1px solid var(--line)}
+.note{font-size:13px;color:var(--m);margin-top:14px}
+.nav{position:fixed;bottom:14px;right:18px;font-size:12px;color:var(--m);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+@media (max-width:760px){.stats{grid-template-columns:1fr}.split{grid-template-columns:1fr}h1{font-size:32px}.chart{height:260px}header,.body{padding-left:20px;padding-right:20px}}
+.progress{margin-top:30px;background:rgba(255,255,255,.06);border:1px solid #2a4236;border-radius:18px;padding:22px 26px}.ptop{display:flex;justify-content:space-between;align-items:baseline;color:#c3d3ca;font-size:15px}.ptop b{font-size:28px;color:#2BB673;font-weight:800}.track{margin:14px 0 10px;height:18px;background:#1b3026;border-radius:999px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#1f9a5f,#2BB673);border-radius:999px}.pbot{display:flex;justify-content:space-between;color:#9fb7aa;font-size:13px}
+</style></head>
+<body>
+<div class="deck" id="deck">
+ <section class="slide dark"><header><svg role="img" aria-label="Vistaguay" width="228" height="29" viewBox="0 0 228 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M56.0752 6.16745C56.0228 6.0649 55.9971 5.95085 56.0003 5.83577C56.0003 5.71807 56.0752 5.56828 56.2356 5.38639C56.3854 5.20449 56.6101 5.1189 56.8883 5.1189H59.6274C60.2801 5.1189 60.7723 5.51478 61.1146 6.30655L65.9508 17.0703L70.787 6.30655C71.1294 5.52548 71.6216 5.1296 72.2743 5.1189H75.0133C75.3022 5.1189 75.5269 5.20449 75.6767 5.38639C75.8265 5.56828 75.9014 5.71807 75.9014 5.83577C75.9014 5.95346 75.88 6.07116 75.8372 6.16745L68.6471 21.7567C68.2512 22.6019 67.6628 23.0299 66.8603 23.0299H65.0628C64.2603 23.0299 63.6718 22.6019 63.276 21.7567L56.0752 6.16745Z" fill="#FAFAFA"/>
+<path d="M78.1777 21.8744V6.30655C78.1777 5.98556 78.2954 5.70737 78.5308 5.47198C78.7662 5.23659 79.0444 5.1189 79.3654 5.1189H81.6872C82.0296 5.1189 82.3185 5.23659 82.5431 5.47198C82.7678 5.70737 82.8855 5.98556 82.8855 6.30655V21.853C82.8855 22.174 82.7678 22.4522 82.5324 22.6875C82.2971 22.9122 82.0189 23.0299 81.6872 23.0299H79.3654C79.0444 23.0299 78.7662 22.9229 78.5308 22.6982C78.2954 22.4736 78.1777 22.1954 78.1777 21.8744Z" fill="#FAFAFA"/>
+<path d="M85.7031 18.4386C85.7031 17.9464 85.8529 17.5934 86.1418 17.3794C86.4307 17.1654 86.7196 17.0584 86.9871 17.0584H88.4743C89.2233 17.0584 89.7904 17.465 90.1862 18.2781C90.5821 19.0913 91.4595 19.4979 92.8183 19.4979L97.1837 19.5835C98.6496 19.5835 99.3771 19.102 99.3771 18.1497C99.3771 17.4222 98.4784 16.8551 96.6916 16.4378C95.8891 16.2452 95.0117 16.0526 94.0488 15.8707C93.0858 15.6781 92.1229 15.4428 91.1706 15.1646C90.2183 14.8864 89.341 14.544 88.5385 14.1695C87.736 13.7843 87.0941 13.26 86.6019 12.586C86.1097 11.9119 85.8636 11.1308 85.8636 10.2214C85.8636 8.55225 86.4628 7.2576 87.6504 6.35884C88.8381 5.46008 90.8924 5 93.792 5L96.959 5.0749C98.6603 5.0749 100.201 5.51358 101.571 6.39094C102.94 7.2683 103.625 8.37036 103.625 9.6864C103.625 10.1786 103.475 10.5317 103.186 10.7457C102.897 10.9596 102.619 11.0666 102.352 11.0666H100.864C100.115 11.0666 99.5483 10.6601 99.1524 9.83619C98.7566 9.01233 97.8792 8.60575 96.5204 8.60575L92.7648 8.53085C91.299 8.53085 90.5714 9.01233 90.5714 9.96459C90.5714 10.4889 91.0315 10.9168 91.9624 11.2485C92.8932 11.5802 94.0167 11.8798 95.3327 12.1259C96.6488 12.3827 97.9755 12.6823 99.3129 13.0461C100.64 13.3991 101.774 13.9983 102.705 14.8115C103.636 15.6353 104.096 16.6518 104.096 17.8822C104.096 19.5514 103.496 20.846 102.309 21.7448C101.11 22.6435 99.0669 23.1036 96.1673 23.1036L92.3796 23.0287C90.6677 23.0287 89.1377 22.59 87.7574 21.7127C86.3986 20.8567 85.7031 19.7547 85.7031 18.4386Z" fill="#FAFAFA"/>
+<path d="M104.991 7.47129V6.29434C104.991 5.95195 105.098 5.67376 105.334 5.44907C105.558 5.22438 105.836 5.10669 106.179 5.10669H122.025C122.367 5.10669 122.645 5.22438 122.87 5.44907C123.095 5.67376 123.202 5.95195 123.202 6.29434V7.47129C123.202 7.81367 123.095 8.09186 122.87 8.31655C122.645 8.54124 122.367 8.64824 122.025 8.64824H116.45V21.8729C116.45 22.1939 116.333 22.472 116.108 22.686C115.883 22.9107 115.605 23.0177 115.273 23.0177H112.909C112.588 23.0177 112.31 22.9107 112.074 22.686C111.85 22.4613 111.732 22.1939 111.732 21.8729V8.64824H106.157C105.815 8.64824 105.537 8.54124 105.312 8.31655C105.109 8.10256 104.991 7.81367 104.991 7.47129Z" fill="#FAFAFA"/>
+<path d="M123.033 21.8746L126.168 9.98743C127.013 6.74547 129.784 5.12984 134.46 5.11914H141.19C141.5 5.11914 141.757 5.23684 141.96 5.47223C142.164 5.70762 142.271 5.9751 142.271 6.28539V21.8853C142.271 22.2063 142.153 22.4845 141.918 22.6985C141.682 22.9232 141.404 23.0302 141.083 23.0302H138.74C138.398 23.0302 138.119 22.9232 137.895 22.6985C137.67 22.4738 137.563 22.1956 137.563 21.8532V18.7076H128.682L127.848 21.8532C127.762 22.1956 127.58 22.4738 127.281 22.6985C126.981 22.9232 126.682 23.0302 126.361 23.0302H123.9C123.579 23.0302 123.343 22.9339 123.204 22.752C123.065 22.5594 122.99 22.3989 123.001 22.2598C122.99 22.11 123.012 21.9816 123.033 21.8746ZM129.603 15.166H137.552V8.64999H133.989C133.187 8.64999 132.491 8.87468 131.892 9.33476C131.293 9.78414 130.897 10.394 130.683 11.1644L129.603 15.166Z" fill="#FAFAFA"/>
+<path d="M147.278 20.8884C145.802 19.4012 145.063 17.1222 145.063 14.0514C145.063 10.9806 145.834 8.71234 147.385 7.2358C148.926 5.75926 151.248 5.021 154.329 5.021H157.111C158.951 5.021 160.61 5.45968 162.086 6.33704C163.563 7.2144 164.301 8.31645 164.301 9.6325C164.301 10.1247 164.151 10.4778 163.863 10.6918C163.574 10.9057 163.285 11.0127 163.017 11.0127H161.53C160.813 11.0127 160.246 10.6062 159.818 9.79299C159.39 8.97983 158.342 8.57324 156.672 8.57324H154.447C152.628 8.57324 151.387 8.96913 150.734 9.75019C150.082 10.5313 149.761 11.9757 149.761 14.0728C149.761 16.1699 150.049 17.6251 150.638 18.4275C151.216 19.23 152.264 19.6366 153.762 19.6366H156.319C157.657 19.6366 158.62 19.3798 159.187 18.8662C159.765 18.3526 160.054 17.6144 160.075 16.6621H157.25C157.096 16.6625 156.942 16.6324 156.799 16.5734C156.656 16.5144 156.526 16.4277 156.417 16.3183C156.308 16.2089 156.221 16.079 156.162 15.936C156.103 15.7931 156.073 15.6398 156.073 15.4851V14.5115C156.073 14.3568 156.103 14.2036 156.162 14.0606C156.221 13.9176 156.308 13.7877 156.417 13.6783C156.526 13.5689 156.656 13.4823 156.799 13.4233C156.942 13.3643 157.096 13.3341 157.25 13.3345H163.52C163.675 13.3341 163.828 13.3643 163.971 13.4233C164.114 13.4823 164.244 13.5689 164.353 13.6783C164.463 13.7877 164.549 13.9176 164.608 14.0606C164.667 14.2036 164.698 14.3568 164.697 14.5115V15.9024C164.697 18.2349 164.002 20.0218 162.6 21.2736C161.198 22.5254 159.144 23.1567 156.448 23.1567H153.634C150.884 23.1246 148.766 22.3757 147.278 20.8884Z" fill="#FAFAFA"/>
+<path d="M167.267 15.9468V6.30655C167.267 5.98556 167.384 5.70737 167.609 5.47198C167.834 5.23659 168.123 5.1189 168.465 5.1189H170.797C171.118 5.1189 171.386 5.23659 171.621 5.47198C171.857 5.70737 171.974 5.98556 171.974 6.30655V15.9682C171.974 17.188 172.242 18.1081 172.777 18.7073C173.312 19.3065 174.146 19.6061 175.27 19.6061H177.271C178.394 19.6061 179.229 19.3065 179.764 18.7073C180.299 18.1081 180.566 17.1987 180.566 15.9682V6.30655C180.566 5.98556 180.684 5.70737 180.909 5.47198C181.133 5.23659 181.411 5.1189 181.743 5.1189H184.065C184.407 5.1189 184.696 5.23659 184.932 5.47198C185.167 5.70737 185.285 5.98556 185.285 6.30655V15.9468C185.285 18.2258 184.611 19.9913 183.273 21.2431C181.936 22.495 179.978 23.1262 177.399 23.1262H175.152C172.574 23.1262 170.616 22.495 169.278 21.2431C167.93 19.9913 167.267 18.2258 167.267 15.9468Z" fill="#FAFAFA"/>
+<path d="M187.134 21.8744L190.269 9.98719C191.114 6.74523 193.885 5.1296 198.561 5.1189H205.291C205.601 5.1189 205.858 5.23659 206.061 5.47198C206.264 5.70737 206.371 5.97486 206.371 6.28515V21.8851C206.371 22.2061 206.254 22.4843 206.018 22.6982C205.783 22.9122 205.505 23.0299 205.184 23.0299H202.841C202.498 23.0299 202.22 22.9229 201.995 22.6982C201.771 22.4736 201.664 22.1954 201.664 21.853V18.7073H192.783L191.948 21.853C191.863 22.1954 191.681 22.4736 191.381 22.6982C191.093 22.9229 190.782 23.0299 190.461 23.0299H188C187.679 23.0299 187.444 22.9336 187.305 22.7517C187.166 22.5591 187.091 22.3987 187.102 22.2596C187.102 22.1098 187.112 21.9814 187.134 21.8744ZM193.703 15.1658H201.653V8.64975H198.09C197.288 8.64975 196.592 8.87444 195.993 9.33452C195.394 9.7839 194.998 10.3938 194.784 11.1641L193.703 15.1658Z" fill="#FAFAFA"/>
+<path d="M208.664 5.71807C208.664 5.32219 208.878 5.1189 209.317 5.1189H211.692C212.634 5.1189 213.361 5.51478 213.864 6.30655L217.908 12.5337L221.942 6.30655C222.456 5.51478 223.183 5.1189 224.114 5.1189H226.5C226.928 5.1189 227.142 5.32219 227.142 5.71807C227.142 5.89996 227.078 6.09255 226.939 6.30655L220.262 16.6316V21.8744C220.262 22.1954 220.145 22.4736 219.92 22.6875C219.695 22.9122 219.417 23.0192 219.085 23.0192H216.742C216.421 23.0192 216.143 22.9122 215.908 22.6875C215.672 22.4629 215.555 22.1954 215.555 21.8744V16.6316L208.889 6.30655C208.728 6.09255 208.664 5.89996 208.664 5.71807Z" fill="#FAFAFA"/>
+<path d="M28.6787 19.8237H41.7655C42.8327 18.6364 43.7932 17.3557 44.6203 15.9817C45.314 14.8211 45.314 13.3937 44.6203 12.2331C42.8255 9.27205 40.4417 6.71117 37.6167 4.70923L30.1595 17.3157L28.6787 19.8237Z" fill="#47C278"/>
+<path d="M24.5509 6.05508L20.9891 0.0119629C15.1994 0.358808 9.90338 2.57328 5.78125 6.05508H24.5509Z" fill="#47C278"/>
+<path d="M17.8178 22.1574L14.4427 16.4211L9.50684 24.7721C13.0153 26.7998 17.0707 28.0271 21.393 28.2139L17.8178 22.1574Z" fill="#47C278"/>
+<path d="M3.37507 8.39136C2.30786 9.57864 1.34736 10.8593 0.520268 12.2333C-0.173423 13.3939 -0.173423 14.8213 0.520268 15.9819C2.29452 18.9301 4.68241 21.4914 7.52388 23.4925L16.4618 8.39136H3.37507Z" fill="#47C278"/>
+<path d="M20.5703 22.1587L24.1321 28.2018C29.7265 27.8892 35.068 25.7684 39.3533 22.1587H20.5703Z" fill="#47C278"/>
+<path d="M30.6889 11.7927L35.6247 3.44177C32.0036 1.35142 27.9296 0.170416 23.752 0L30.6889 11.7927Z" fill="#47C278"/>
+</svg></header>
+  <div class="body">
+   <div class="eyebrow">Resumen del proyecto</div>
+   <h1>Hectáreas voladas y procesadas<br><em>con Syngenta</em></h1>
+   <p class="p">Julio a octubre de 2026</p>
+   <div class="stats" id="kpis"></div>
+   <div class="progress"><div class="ptop"><span>Avance del proyecto</span><b>55.0%</b></div>
+    <div class="track"><div class="fill" style="width:55.0%"></div></div>
+    <div class="pbot"><span>1.374,6 ha voladas</span><span>Objetivo: 2.500 ha</span></div></div>
+   <div class="note" style="color:#9fb7aa">Voladas y procesadas coinciden porque todas las filas figuran como entregadas (SI).</div>
+  </div></section>
+
+ <section class="slide">
+  <div class="body"><div class="eyebrow">Informe general</div><h2>Hectáreas por cultivo</h2><p class="lead">Distribución de hectáreas por cultivo.</p>
+   <div class="card"><div class="split"><div class="chart"><canvas id="cCul"></canvas></div><div id="tCul"></div></div></div></div></section>
+
+ <section class="slide">
+  <div class="body"><div class="eyebrow">Informe general</div><h2>Pre vs. pos-emergente</h2><p class="lead">Hectáreas según objetivo de aplicación.</p>
+   <div class="card"><div class="split"><div class="chart"><canvas id="cObj"></canvas></div><div id="tObj"></div></div></div></div></section>
+
+ <section class="slide"><div class="body"><div class="eyebrow">Informe general</div><h2>Hectáreas por localidad</h2><p class="lead">Hectáreas y pedidos por localidad.</p><div class="card"><div class="chart" style="height:470px"><canvas id="cLoc"></canvas></div></div></div></section>
+</div>
+<div class="nav">Usá la rueda del mouse o las flechas para navegar</div>
+
+<script>
+const ROWS = [["Agro Uranga", "Uranga", "Trigo", "Pos-emergente", 103.4], ["Agro Uranga", "Uranga", "Trigo", "Pos-emergente", 50.6], ["Polder", "Azucena", "Barbecho", "Pre-emergente", 22.0], ["Polder", "Azucena", "Barbecho", "Pre-emergente", 40.1], ["Polder", "Azucena", "Barbecho", "Pre-emergente", 87.1], ["Mauricio Simon", "Canals", "Barbecho", "Pre-emergente", 48.0], ["Mauricio Simon", "Canals", "Barbecho", "Pre-emergente", 66.2], ["Mauricio Simon", "Colonia Bremen", "Barbecho", "Pre-emergente", 39.4], ["Mauricio Simon", "Pueblo Italiano", "Barbecho", "Pre-emergente", 35.3], ["Division Agropecuaria", "Noetinger", "Barbecho", "Pre-emergente", 96.3], ["Sin cliente informado", "San Nicolás de los Arroyos", "Barbecho", "Pre-emergente", 175.4], ["Sin cliente informado", "Parera", "Barbecho", "Pre-emergente", 69.0], ["Sin cliente informado", "Parera", "Barbecho", "Pre-emergente", 31.0], ["Sin cliente informado", "Parera", "Barbecho", "Pre-emergente", 33.0], ["Sin cliente informado", "Cruz Alta", "Maiz", "Pos-emergente", 57.6], ["Sin cliente informado", "Cruz Alta", "Maiz", "Pos-emergente", 41.6], ["Bindu", "Marcos Juárez", "Maiz", "Pos-emergente", 59.5], ["Morel", "Chazón", "Maiz", "Pos-emergente", 163.0], ["Bindu", "Noetinger", "Maiz", "Pos-emergente", 58.6], ["Sin cliente informado", "Villa Mercedes", "Barbecho", "Pre-emergente", 97.5]];
+const TOT = ROWS.reduce((a,r)=>a+r[4],0);
+const f = n => n.toLocaleString('es-AR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const pct = n => (n/TOT*100).toFixed(1)+'%';
+const group = (idx, rows=ROWS) => { const m={}; rows.forEach(r=>{const k=r[idx]; m[k]=m[k]||{ha:0,n:0}; m[k].ha+=r[4]; m[k].n++;}); return Object.entries(m).sort((a,b)=>b[1].ha-a[1].ha); };
+const table = (head, items) => `<table><thead><tr><th>${head}</th><th>Hectáreas</th><th>% del total</th><th>Pedidos</th></tr></thead><tbody>${items.map(([k,v])=>`<tr><td>${k}</td><td>${f(v.ha)}</td><td>${pct(v.ha)}</td><td>${v.n}</td></tr>`).join('')}</tbody></table>`;
+const PAL=['#2BB673','#0C1711','#7BD9A8','#A7B5AE','#1F7A4E','#D9F2E4'];
+const bar = (id, items, horizontal=true) => new Chart(document.getElementById(id),{type:'bar',data:{labels:items.map(i=>i[0]),datasets:[{data:items.map(i=>+i[1].ha.toFixed(1)),backgroundColor:'#2BB673',borderRadius:8}]},options:{indexAxis:horizontal?'y':'x',plugins:{legend:{display:false}},responsive:true,maintainAspectRatio:false}});
+
+document.getElementById('kpis').innerHTML = [['Hectáreas voladas',f(TOT)],['Hectáreas procesadas',f(TOT)],['Pedidos (filas)',ROWS.length]].map(([l,v])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+const cul=group(2), obj=group(3), loc=group(1);
+bar('cCul',cul,false); document.getElementById('tCul').innerHTML=table('Cultivo',cul);
+new Chart(document.getElementById('cObj'),{type:'doughnut',data:{labels:obj.map(o=>o[0]),datasets:[{data:obj.map(o=>+o[1].ha.toFixed(1)),backgroundColor:PAL,borderWidth:0}]},options:{cutout:'62%',plugins:{legend:{position:'bottom'}},maintainAspectRatio:false}});
+document.getElementById('tObj').innerHTML=table('Objetivo',obj);
+const LOCS=loc; const maxHa=Math.max(...loc.map(l=>l[1].ha));
+const lblPlugin={id:'lbl',afterDatasetsDraw(c){const ctx=c.ctx;const m=c.getDatasetMeta(0);ctx.save();ctx.fillStyle='#14201a';ctx.font='600 13px "Plus Jakarta Sans",system-ui,sans-serif';ctx.textBaseline='middle';m.data.forEach((b,i)=>{const it=LOCS[i];ctx.fillText(f(it[1].ha)+' ha · '+it[1].n+(it[1].n===1?' pedido':' pedidos'),b.x+8,b.y)});ctx.restore();}};
+new Chart(document.getElementById('cLoc'),{type:'bar',plugins:[lblPlugin],data:{labels:loc.map(l=>l[0]),datasets:[{data:loc.map(l=>+l[1].ha.toFixed(1)),backgroundColor:'#2BB673',borderRadius:8}]},options:{indexAxis:'y',layout:{padding:{right:150}},plugins:{legend:{display:false}},scales:{x:{suggestedMax:maxHa*1.25,grid:{color:'#e6eee9'}}},responsive:true,maintainAspectRatio:false}});
+
+const d=document.getElementById('deck'), s=[...d.querySelectorAll('.slide')];
+document.addEventListener('keydown',e=>{const i=Math.round(d.scrollTop/d.clientHeight); if(e.key==='ArrowDown'||e.key==='PageDown'){s[Math.min(i+1,s.length-1)].scrollIntoView({behavior:'smooth'})} if(e.key==='ArrowUp'||e.key==='PageUp'){s[Math.max(i-1,0)].scrollIntoView({behavior:'smooth'})}});
+</script>
+</body></html>
